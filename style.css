@@ -152,3 +152,10 @@ footer a:hover{text-decoration:underline}
 @media(max-width:55rem){.hero-inner{gap:2rem}.contact-layout{grid-template-columns:1fr}.nav .btn{padding:.85rem .6rem}.wrap{width:calc(100% - 3rem)}}
 @media(max-width:48rem){.wrap{width:calc(100% - 2rem)}.topbar .wrap{min-height:0;padding-block:.8rem}.brand img{height:43px}.nav .btn{padding:.7rem .15rem;font-size:clamp(.73rem,2.8vw,.95rem)}.nav .btn:last-child{margin-left:0;border:0}.nav .btn:last-child.active{box-shadow:inset 0 -2px var(--red)}.hero-inner{grid-template-columns:1fr;min-height:0;padding-block:4rem;gap:2rem}.hero h1{font-size:clamp(2.7rem,10vw,4rem)}.hero-aside{padding:1.5rem}.hero .actions{gap:.7rem}.hero .btn{font-size:.9rem;padding:.85rem 1rem}.corporate-band .wrap{grid-template-columns:1fr;gap:1rem}.corporate-band div div{border-left:0;border-top:1px solid var(--line);padding:.7rem 0 0}.corporate-band div div:first-child{border-top:0;padding-top:0}.page-head{padding:3rem 0 2rem}section.block{padding:3rem 0}.sectors{grid-template-columns:1fr}.sector,.sector:first-child{padding:1.6rem;min-height:0}.cols{gap:1.5rem}.card{padding:1.6rem}.contact-side,form{padding:1.4rem}.footer-top{grid-template-columns:1fr 1fr;gap:1.5rem}.footer-top>div:first-child{grid-column:1/-1}.footer-bottom{display:grid;gap:.5rem}}
 @media(prefers-reduced-motion:reduce){.sector:hover{transform:none}}
+
+/* Corporate wordmark lockup */
+.topbar .brand{display:inline-flex;align-items:center;gap:1rem;text-decoration:none;color:var(--ink);max-width:100%}
+.brand-name{display:block;border-left:1px solid #b4a68e;padding-left:1rem;font:600 1.3rem/1.2 var(--serif);letter-spacing:-.025em;white-space:nowrap}
+@media(max-width:64rem){.topbar .brand{gap:.75rem}.brand-name{font-size:1.12rem;padding-left:.75rem}.nav .btn{padding-inline:.65rem}}
+@media(min-width:48.01rem) and (max-width:60rem){.topbar .wrap{flex-direction:column;gap:.75rem}.topbar .nav{justify-content:center}}
+@media(max-width:48rem){.brand-name{font-size:clamp(1rem,4.3vw,1.25rem)}.topbar .brand img{max-width:95px;object-fit:contain}}
