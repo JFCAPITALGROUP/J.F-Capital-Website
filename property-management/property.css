@@ -41,3 +41,16 @@
 .pm hr{border:0;border-top:1px solid var(--line);margin:1.5rem 0}
 @media(max-width:72rem){.pm .topbar .wrap{flex-direction:column;gap:.6rem}.pm .topbar .nav{justify-content:center}}
 @media(max-width:48rem){.pm-hero-inner,.pm-service-grid,.pm-cards,.pm-about{grid-template-columns:1fr;gap:1rem}.pm-hero-inner{padding-block:3.5rem;min-height:0}.pm-architecture{padding:1rem}.pm-architecture svg{max-height:220px}.pm-service{padding:1.5rem;min-height:0}.pm-inner-hero{padding:2.5rem 0}.pm .topbar .nav .btn{padding-inline:.12rem}.pm .topbar .brand img{max-width:65px}.pm .topbar .brand-name{font-size:clamp(.92rem,3.8vw,1.2rem)}.pm-group .wrap{justify-content:center;text-align:center}}
+
+/* Owner conversion and accessibility */
+.pm-faq{display:grid;gap:.7rem;margin:2rem 0}
+.pm-faq details{background:#fff;border:1px solid var(--line);padding:1rem 1.25rem}
+.pm-faq summary{cursor:pointer;font-weight:600;min-height:30px}
+.pm-faq summary:focus-visible{outline:2px solid var(--ink);outline-offset:4px}
+.pm-faq p{margin:.75rem 0 0;color:var(--muted)}
+.pm #inquiry{scroll-margin-top:8rem}
+.pm .nav .btn:last-child{color:var(--red-dark);border-color:var(--red-dark)}
+.pm-mobile-contact{display:none}
+.pm .btn:disabled{opacity:.65;cursor:wait}
+.pm form [role="status"]{margin:0;font-weight:600;color:var(--ink)}
+@media(max-width:48rem){.pm-mobile-contact{position:fixed;bottom:0;left:0;right:0;z-index:20;background:#fff;border-top:1px solid var(--line);box-shadow:0 -4px 20px #102d2915;padding:.6rem max(1rem,env(safe-area-inset-right)) calc(.6rem + env(safe-area-inset-bottom)) max(1rem,env(safe-area-inset-left));display:flex;align-items:center;justify-content:space-between;gap:.5rem}.pm-mobile-contact a{font-size:.88rem}.pm-mobile-contact .btn{padding:.75rem .65rem}.pm:has(.pm-mobile-contact){padding-bottom:calc(76px + env(safe-area-inset-bottom))}.pm #inquiry{scroll-margin-top:1rem}.pm .topbar .nav .btn{min-height:44px;display:flex;align-items:center;justify-content:center;white-space:normal}.pm .topbar .brand-name{white-space:normal}}
