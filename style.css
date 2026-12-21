@@ -159,3 +159,9 @@ footer a:hover{text-decoration:underline}
 @media(max-width:64rem){.topbar .brand{gap:.75rem}.brand-name{font-size:1.12rem;padding-left:.75rem}.nav .btn{padding-inline:.65rem}}
 @media(min-width:48.01rem) and (max-width:60rem){.topbar .wrap{flex-direction:column;gap:.75rem}.topbar .nav{justify-content:center}}
 @media(max-width:48rem){.brand-name{font-size:clamp(1rem,4.3vw,1.25rem)}.topbar .brand img{max-width:95px;object-fit:contain}}
+
+/* Five consistent corporate navigation destinations */
+body:not(.pm) .topbar .nav{gap:.25rem}
+body:not(.pm) .topbar .nav .btn{padding-inline:.65rem}
+@media(min-width:48.01rem) and (max-width:76rem){body:not(.pm) .topbar .wrap{flex-direction:column;gap:.6rem}body:not(.pm) .topbar .nav{justify-content:center}}
+@media(max-width:48rem){body:not(.pm) .topbar .nav{grid-template-columns:repeat(5,minmax(0,1fr));width:100%}body:not(.pm) .topbar .nav .btn{white-space:normal;overflow-wrap:normal;padding:.6rem .1rem;font-size:clamp(.68rem,2.4vw,.85rem);min-height:44px;display:flex;align-items:center;justify-content:center}}
