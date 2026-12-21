@@ -1,0 +1,43 @@
+/* J.F.C Property Management — scoped brand layer */
+.pm{--ink:#172c2a;--muted:#52635f;--red:#35685b;--red-dark:#244c42;--gold:#bca47a;--wash:#f4f3ee;--line:#dce0d9}
+.pm-group{background:#102d29;color:#e7e8df;font-size:.78rem}
+.pm-group .wrap{display:flex;justify-content:space-between;gap:.5rem;align-items:center;padding-block:.45rem;flex-wrap:wrap}
+.pm-group a{color:#fff;text-decoration:none;font-weight:600}
+.pm .topbar .brand-name{font-size:clamp(1rem,1.65vw,1.25rem)}
+.pm .topbar .brand img{max-width:100px;object-fit:contain}
+.pm .topbar .nav{gap:.3rem}
+.pm .topbar .nav .btn{padding-inline:.7rem}
+.pm .pm-hero{background:radial-gradient(ellipse at 85% 30%,#365c50,transparent 55%),linear-gradient(115deg,#0c2926,#193e36)}
+.pm-hero-inner{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:3rem;align-items:center;padding-block:6rem;min-height:560px}
+.pm-hero h1{font:400 clamp(3rem,6.5vw,5.5rem)/1.05 var(--serif);letter-spacing:-.05em;margin:1rem 0 1.5rem}
+.pm-hero .lede{color:#e2e9e3}
+.pm-architecture{border:1px solid #bca47a66;padding:2rem;color:#cbbb94;display:grid;justify-items:center;background:#ffffff05}
+.pm-architecture svg{width:100%;max-height:320px}
+.pm-architecture span{font-size:.68rem;letter-spacing:.2em}
+.pm-launch{font-size:.82rem;color:#d3c5a9;margin-top:1.5rem}
+.pm .btn.primary{background:#35685b;border-color:#35685b;color:#fff}
+.pm .btn.primary:hover{background:#244c42;border-color:#244c42}
+.pm-hero .btn.primary,.pm-cta .btn.primary{background:#d0b98c;border-color:#d0b98c;color:#142e29}
+.pm-hero .btn.primary:hover,.pm-cta .btn.primary:hover{background:#e3d3b2}
+.pm-service-grid,.pm-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.25rem;margin-top:2rem}
+.pm-service{padding:2.5rem;border-top:3px solid var(--gold);background:var(--wash);display:flex;flex-direction:column;min-height:240px}
+.pm-service:nth-child(2){background:#173b33;color:#fff}
+.pm-service:nth-child(2) .eyebrow,.pm-service:nth-child(2) .text-link{color:#e1cda6}
+.pm-service h3{font:400 clamp(1.8rem,3vw,2.5rem)/1.2 var(--serif)}
+.pm-cards{grid-template-columns:repeat(3,minmax(0,1fr))}
+.pm-card{padding:1.75rem;border-top:2px solid var(--gold);background:#fff}
+.pm-card p{color:var(--muted);margin-bottom:0}
+.pm-about{display:grid;grid-template-columns:1fr 1fr;gap:3rem}
+.pm-cta{background:#15392f;color:#fff}
+.pm-cta .eyebrow{color:#d8c5a0}
+.pm footer{background:#102d29}
+.pm-inner-hero{background:var(--wash);padding:4.5rem 0;border-bottom:1px solid var(--line)}
+.pm-inner-hero h1{font:400 clamp(2.8rem,6vw,4.7rem)/1.12 var(--serif);letter-spacing:-.04em;margin:1rem 0;max-width:20ch}
+.pm-inner-hero .btn{margin-top:1.5rem}
+.pm-back{display:block;text-decoration:none;font-size:.85rem;margin-bottom:1.5rem;text-transform:capitalize}
+.pm-types{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.5rem}
+.pm-types span{border:1px solid var(--line);padding:.8rem 1.2rem;background:var(--wash)}
+.pm-form-note{font-size:.84rem;color:var(--muted);margin:0}
+.pm hr{border:0;border-top:1px solid var(--line);margin:1.5rem 0}
+@media(max-width:72rem){.pm .topbar .wrap{flex-direction:column;gap:.6rem}.pm .topbar .nav{justify-content:center}}
+@media(max-width:48rem){.pm-hero-inner,.pm-service-grid,.pm-cards,.pm-about{grid-template-columns:1fr;gap:1rem}.pm-hero-inner{padding-block:3.5rem;min-height:0}.pm-architecture{padding:1rem}.pm-architecture svg{max-height:220px}.pm-service{padding:1.5rem;min-height:0}.pm-inner-hero{padding:2.5rem 0}.pm .topbar .nav .btn{padding-inline:.12rem}.pm .topbar .brand img{max-width:65px}.pm .topbar .brand-name{font-size:clamp(.92rem,3.8vw,1.2rem)}.pm-group .wrap{justify-content:center;text-align:center}}
