@@ -165,3 +165,20 @@ body:not(.pm) .topbar .nav{gap:.25rem}
 body:not(.pm) .topbar .nav .btn{padding-inline:.65rem}
 @media(min-width:48.01rem) and (max-width:76rem){body:not(.pm) .topbar .wrap{flex-direction:column;gap:.6rem}body:not(.pm) .topbar .nav{justify-content:center}}
 @media(max-width:48rem){body:not(.pm) .topbar .nav{grid-template-columns:repeat(5,minmax(0,1fr));width:100%}body:not(.pm) .topbar .nav .btn{white-space:normal;overflow-wrap:normal;padding:.6rem .1rem;font-size:clamp(.68rem,2.4vw,.85rem);min-height:44px;display:flex;align-items:center;justify-content:center}}
+
+/* Editorial photography, shared by corporate and property management pages */
+.stock-photo{margin:0 0 1.35rem;width:100%;min-width:0}
+.stock-photo img{display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;background:#e6e8e6}
+.stock-photo figcaption{font-size:.68rem;line-height:1.4;letter-spacing:.04em;color:var(--muted);margin-top:.4rem}
+.hero .stock-photo figcaption{color:#d4dee7}
+.hero-photo img{aspect-ratio:16/9}
+.hero-aside:has(.hero-photo){padding:1.2rem}
+.sector-photo img{aspect-ratio:16/7}
+.stock-break{padding-top:2rem}
+.wide-photo img{aspect-ratio:3/1}
+.side-photo img{aspect-ratio:16/10}
+.pm-hero-photo{margin:0;border:1px solid #bca47a66;padding:.6rem}
+.pm-hero-photo img{aspect-ratio:4/5}
+.service-photo img{aspect-ratio:16/8}
+.pm-service:nth-child(2) .stock-photo figcaption{color:#e1cda6}
+@media(max-width:48rem){.wide-photo img{aspect-ratio:16/9}.pm-hero-photo img{aspect-ratio:16/10}.stock-break{padding-top:1rem}.sector-photo img{aspect-ratio:16/9}}
